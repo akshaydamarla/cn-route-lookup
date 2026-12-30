@@ -1,0 +1,7 @@
+prefix,interface,metric
+0.0.0.0/0,uplink,1
+10.0.0.0/8,campus,5
+10.20.0.0/16,library,10
+10.20.4.0/24,lab-backup,50
+10.20.4.0/24,lab,30
+10.20.4.7/32,printer,99
